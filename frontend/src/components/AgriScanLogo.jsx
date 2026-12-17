@@ -4,6 +4,7 @@ export function AgriScanLogo({
   className = "w-6 h-6",
   bracketColor = "#8CC650",
   leafColor = "#8CC650",
+  veinColor = "#124324",
   showVein = true,
   strokeWidth = 2.2,
 }) {
@@ -53,7 +54,7 @@ export function AgriScanLogo({
       {showVein && (
         <path
           d="M14.6 14.6L21.5 21.8"
-          stroke="#124324"
+          stroke={veinColor}
           strokeWidth="1.5"
           strokeLinecap="round"
         />
