@@ -8,3 +8,10 @@ venv/
 __pycache__/
 *.pt
 *.h5
+
+node_modules/
+dist/
+.env
+*.onnx
+*.pt
+frontend\node_modules
