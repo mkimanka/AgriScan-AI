@@ -1,0 +1,10 @@
+# Frontend
+node_modules/
+dist/
+.env
+
+# Backend & ML Model
+venv/
+__pycache__/
+*.pt
+*.h5
